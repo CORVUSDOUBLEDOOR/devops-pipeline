@@ -1,0 +1,170 @@
+.table,
+.table td {
+  border: 3px solid black;
+  border-collapse: collapse;
+  padding: 10px;
+}
+
+.headerTable {
+  text-align: center;
+  font-size: 30px;
+}
+
+.buttonType,
+.buttonTypePF {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.buttonAD,
+.buttonPF {
+  background-color: pink;
+  border-color: pink;
+}
+
+.buttonAD,
+.buttonPF,
+.buttonA,
+.buttonB,
+.buttonC,
+.buttonD,
+.buttonP,
+.buttonF {
+  height: 30px;
+  border-radius: 10px;
+}
+
+.buttonA {
+  background-color: rgb(58, 141, 235);
+  border-color: rgb(58, 141, 235);
+}
+.buttonB {
+  background-color: rgb(122, 236, 122);
+  border-color: rgb(122, 236, 122);
+}
+.buttonC {
+  background-color: rgb(250, 139, 139);
+  border-color: rgb(250, 139, 139);
+}
+.buttonD {
+  background-color: gray;
+  border-color: gray;
+}
+.buttonP {
+  background-color: cadetblue;
+  border-color: cadetblue;
+}
+
+.buttonF {
+  background-color: red;
+  border-color: red;
+}
+
+.buttonTypePF {
+  display: none;
+}
+
+.inputText {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+.boxInput {
+  padding: 15px;
+}
+.container {
+  padding: 20px;
+  background-color: bisque;
+  border-radius: 15px;
+  margin: 30px;
+}
+.containerG {
+  display: flex;
+  padding: 10px;
+}
+
+.show {
+  padding-left: 60px;
+}
+
+.buttonFlip {
+  display: flex;
+  margin: auto;
+  background-color: bisque;
+  border: 0px solid bisque;
+  color: red;
+}
+
+.buttonFlip:hover {
+  background-color: black;
+}
+
+.GradingG,
+.gradingShow, .result  {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.result {
+  display: none;
+}
+
+.gradingShow {
+  display: none;
+}
+
+.images {
+  height: 150px;
+  width: 100px;
+}
+
+.dRank {
+  display: none;
+}
+
+.showDRank {
+  display: none;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+.redText {
+  color: red;
+  font-weight: bold;
+}
+
+.backCard {
+  display: none;
+}
+
+.logo,
+.logo1,
+.logo2 {
+  height: 250px;
+  margin-left: 110px;
+  padding-bottom: 3px;
+}
+
+.fontBUU {
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 55px;
+}
+
+.imageC3 {
+  height: 130px;
+}
+
+.chImage {
+  display: none;
+  margin-left: 130px;
+}
+
+.logo1,
+.logo2 {
+  display: none;
+}

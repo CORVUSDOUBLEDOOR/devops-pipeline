@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Frontend</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='66160243.css') }}" />
+  </head>
+  <body>
+    <table class="table">
+      <tr>
+        <td>
+          <h2 class="headerTable">Grading Type</h2>
+        </td>
+        <td>
+          <h2 class="headerTable">Grading for Restaurants</h2>
+        </td>
+        <td>
+          <h2 class="headerTable">Information about Restaurants</h2>
+        </td>
+        <td>
+          <h2 class="headerTable">Sanitary Inspection Card</h2>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <div class="buttonType">
+            <button class="buttonAD" id="buttonAD">A - D</button>
+            <button class="buttonPF" id="buttonPF">P - F</button>
+          </div>
+        </td>
+        <td>
+          <div id="buttonType">
+            <div class="buttonType">
+              <button class="buttonA" id="clickA">A</button>
+              <button class="buttonB" id="clickB">B</button>
+              <button class="buttonC" id="clickC">C</button>
+              <button class="buttonD" id="clickD">D</button>
+            </div>
+          </div>
+          <div class="buttonTypePF" id="buttonTypePF">
+            <div class="buttonType">
+              <button class="buttonP" id="pass">Pass</button>
+              <button class="buttonF" id="fail">Fail</button>
+            </div>
+          </div>
+        </td>
+        <td>
+          <div class="boxInput" id="boxInput">
+            <div class="inputText">
+              <span>Card Number</span>
+              <input id="inputNumber" type="text" />
+            </div>
+            <div class="inputText">
+              <span>Type</span>
+              <div>
+              <Select id="dropdown">
+                <option value="select">Select</option>
+                <option value="Restaurant" id="restaurant">Restaurant</option>
+                <option value="Food Truck" id="foodTruck">Food truck</option>
+              </Select>
+              </div>
+            </div>
+            <div class="inputText">
+              <span>Establishment Name</span>
+              <input id="inputEstablishment" type="text" />
+            </div>
+            <div class="inputText">
+              <span>Inspection Date</span>
+              <input id="inputDate" type="date" />
+            </div>
+            <div class="inputText">
+              <span>Address</span>
+              <textarea name="" id="inputAddress"></textarea>
+            </div>
+            <div class="dRank" id="dRank">
+              <p class="headerText">Reasons for failed Sanitary Inspection</p>
+              <div class="checkbox1">
+                <input type="checkbox" id="first" />Not taking the temperature
+                danger zone seriously <br /><input
+                  type="checkbox"
+                  id="second"
+                />Bad food storage practices <br /><input
+                  type="checkbox"
+                  id="third"
+                />Poor employee hygiene
+              </div>
+            </div>
+          </div>
+          <div class="chImage" id="chImage">
+            <button id="inputLogoFirst">
+              <img
+                id="inputLogoFirst"
+                class="imageC3"
+                src="{{ url_for('static', filename='images/buu_eng_transparent.png') }}"
+                alt=""
+              />
+            </button>
+            <br />
+            <button id="inputLogoSecond">
+              <img class="imageC3" src="{{ url_for('static', filename='images/buu_logo_thai.jpg') }}" alt="" />
+            </button>
+            <br />
+            <button id="inputLogoThird">
+              <img
+                class="imageC3"
+                src="{{ url_for('static', filename='images/iclub-noGradient-CircleBk.png') }}"
+                alt=""
+              />
+            </button>
+          </div>
+        </td>
+        <td>
+          <div class="container">
+            <div class="frontCard" id="frontCard">
+              <h1 id="headerSan">SANITARY INSPECTION</h1>
+              <div class="containerG">
+                <img
+                  class="images"
+                  id="images"
+                  src="{{ url_for('static', filename='images/LetterG.png')}}"
+                  alt="G"
+                />
+                <div class="show">
+                  <span class="GradingG" id="gradingShowG">(GRADING)</span>
+                  <span class="result" id="result">(RESULT)</span>
+                  <span class="gradingShow" id="gradingShowA">Grading A</span>
+                  <span class="gradingShow" id="gradingShowB">Grading B</span>
+                  <span class="gradingShow" id="gradingShowC">Grading C</span>
+                  <span class="gradingShow" id="gradingShowD">Grading D</span>
+                  <span class="gradingShow" id="resultShow">(RESULT)</span>
+                  <span class="gradingShow" id="passShow"
+                    >Pass a Sanitary Inspection</span
+                  >
+                  <span class="gradingShow" id="failShow"
+                    >Fall a Sanitary Inspection</span
+                  >
+                  <p>Card Number : <span id="showNumber"></span></p>
+                  <p>
+                    <span id="showType">Type</span>:
+                    <span id="showEstablishmentName">Establishment Name</span>
+                  </p>
+                  <span
+                    >Inspection Date :
+                    <span id="showDate">mm/dd/yyyy</span></span
+                  >
+                </div>
+              </div>
+              <p>
+                Address :
+                <span id="showAddress"
+                  >House number, Sub-district, District, Province</span
+                >
+              </p>
+              <div class="showDRank" id="showDRank">
+                <p class="redText">Reasons for failed Sanitary Inspection</p>
+                <p id="showFirst">
+                  Not taking the temperature danger zone seriously
+                </p>
+                <p id="showSecond">Bad food storage practices</p>
+                <p id="showThird">Poor employee hygiene</p>
+              </div>
+              <button class="buttonFlip" id="doubleClickButtonFront">
+                Front
+              </button>
+            </div>
+
+            <div class="backCard" id="backCard">
+              <h1 id="headerSan1">SANITARY INSPECTION CARD</h1>
+              <img
+                class="logo"
+                id="logoFirst"
+                src="{{ url_for('static', filename='images/buu_eng_transparent.png')}}"
+                alt=""
+              />
+              <img
+                class="logo1"
+                id="logoSecond"
+                src="{{ url_for('static', filename='images/buu_logo_thai.jpg')}}"
+                alt=""
+              />
+              <img
+                class="logo2"
+                id="logoThird"
+                src="{{ url_for('static', filename='images/iclub-noGradient-CircleBk.png')}}"
+                alt=""
+              />
+              <p class="fontBUU">Faculty of informatics, Burapha University.</p>
+              <button class="buttonFlip" id="doubleClickButtonBack">
+                back
+              </button>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </table>
+    <script src="{{ url_for('static', filename='66160243.js') }}"></script>
+  </body>
+</html>
